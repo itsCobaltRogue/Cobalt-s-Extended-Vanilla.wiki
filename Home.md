@@ -1,1 +1,1 @@
-Welcome to the Cobalt-s-Extended-Vanilla wiki!
+Welcome to the wiki, pages are on the right.
