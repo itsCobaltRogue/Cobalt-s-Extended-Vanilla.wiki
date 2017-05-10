@@ -25,10 +25,12 @@ How to create a server:
 21. Open server.properties with your notepad of choice. 
 22. For level-type=DEFAULT change to level-type=quark_realistic
 23. This file is where you do changes on your own accord like any other minecraft server, ip,  ports, welcome text, pvp options etc. Do that now.
-21. Once done, Open forge-11.2-XX.XX.XXX-universal.jar from your server folder, a new server window opens.
-22. Wait until the log and chat window asks if you want to continue and type "/fml confirm" in the input box.
-23. Wait until the server log says done.
-24. Your server should be complete! Others should be able to join.
-Note: Every time you want to start your server do step 21.
+24. Once done, Open forge-11.2-XX.XX.XXX-universal.jar from your server folder, a new server window opens.
+25. Wait until the log and chat window asks if you want to continue and type "/fml confirm" in the input box.
+26. Wait until the server log says done.
+27. Your server should be complete! Others should be able to join.
+
+
+Note: Every time you want to start your server do step 24.
 Note: Stop your server by typing "/stop" in the server window.
 
