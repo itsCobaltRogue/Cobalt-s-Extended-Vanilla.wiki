@@ -3,7 +3,7 @@ Welcome to the Cobalt's Extended Vanilla wiki!
 How to create a server:
 
 1. Head over to [this website](http://files.minecraftforge.net/)
-2. If 1.11 is not selected click 1.11
+2. If 1.11.2 is not selected click 1.11.2
 3. Download the latest installer by clicking "Installer" under the download latest table.
 4. Place on your desktop.
 5. Head over to [this website](https://s3.amazonaws.com/Minecraft.Download/versions/1.11.2/minecraft_server.1.11.2.jar) to direct download the Minecraft Server jar.
