@@ -1,1 +1,1 @@
-Welcome to the wiki, pages are on the right.
+Welcome to the wiki! this is where the most asked questions and their answers are located.
